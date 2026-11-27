@@ -38,3 +38,10 @@ Opções:
 PDFs que não estiverem nesse formato são ignorados e aparecem como `IGNORADO` no resumo.
 
 `OpenSans-Regular.ttf` é distribuída sob a SIL Open Font License 1.1.
+
+## Versão no navegador (`editor.html`)
+
+Abra `editor.html` no navegador: arraste os PDFs, escolha a nova data e baixe os
+corrigidos (um a um ou todos num .zip). Nada é enviado para servidor; o
+processamento acontece no próprio navegador. O texto antigo da data é removido do
+PDF (não fica escondido por baixo) e o novo é escrito com a mesma fonte.
