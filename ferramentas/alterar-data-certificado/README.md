@@ -43,5 +43,10 @@ PDFs que não estiverem nesse formato são ignorados e aparecem como `IGNORADO` 
 
 Abra `editor.html` no navegador: arraste os PDFs, escolha a nova data e baixe os
 corrigidos (um a um ou todos num .zip). Nada é enviado para servidor; o
-processamento acontece no próprio navegador. O texto antigo da data é removido do
+processamento acontece no próprio navegador.
+
+O editor também pode trocar a porcentagem ("pontuação maior ou igual a ___%").
+Como essa frase faz parte da imagem de fundo do modelo, o trecho é coberto e
+reescrito com Montserrat Medium (`Montserrat-Medium.ttf`, SIL OFL 1.1), na mesma
+posição. Só funciona em páginas A4 deitadas deste modelo do Canva. O texto antigo da data é removido do
 PDF (não fica escondido por baixo) e o novo é escrito com a mesma fonte.
